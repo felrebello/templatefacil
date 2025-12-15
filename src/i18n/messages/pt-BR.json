@@ -1,0 +1,223 @@
+{
+  "common": {
+    "loading": "Carregando...",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "create": "Criar",
+    "search": "Buscar",
+    "back": "Voltar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "close": "Fechar",
+    "confirm": "Confirmar",
+    "yes": "Sim",
+    "no": "Não",
+    "error": "Erro",
+    "success": "Sucesso",
+    "warning": "Atenção"
+  },
+  "auth": {
+    "login": "Entrar",
+    "logout": "Sair",
+    "register": "Criar conta",
+    "email": "E-mail",
+    "password": "Senha",
+    "confirmPassword": "Confirmar senha",
+    "name": "Nome completo",
+    "forgotPassword": "Esqueceu a senha?",
+    "resetPassword": "Redefinir senha",
+    "loginWithGoogle": "Entrar com Google",
+    "registerWithGoogle": "Registrar com Google",
+    "noAccount": "Não tem uma conta?",
+    "hasAccount": "Já tem uma conta?",
+    "createFreeAccount": "Criar conta grátis"
+  },
+  "projects": {
+    "title": "Meus Projetos",
+    "newProject": "Novo Projeto",
+    "noProjects": "Nenhum projeto ainda",
+    "noProjectsDescription": "Faça upload do seu primeiro PDF para começar",
+    "upload": "Fazer upload",
+    "uploadPdf": "Arraste um PDF ou clique para selecionar",
+    "maxSize": "Máximo 50MB • Apenas arquivos PDF",
+    "searchProjects": "Buscar projetos...",
+    "projectsCount": "{count} projeto(s)",
+    "calibrated": "Calibrado",
+    "notCalibrated": "Não calibrado"
+  },
+  "editor": {
+    "tools": {
+      "select": "Seleção",
+      "pan": "Mover",
+      "line": "Linha",
+      "arrow": "Seta",
+      "circle": "Círculo",
+      "rectangle": "Retângulo",
+      "ellipse": "Elipse",
+      "text": "Texto",
+      "freehand": "Desenho livre",
+      "measurement": "Medição",
+      "angle": "Ângulo",
+      "stamp": "Carimbo",
+      "eraser": "Borracha",
+      "calibrate": "Calibrar"
+    },
+    "actions": {
+      "undo": "Desfazer",
+      "redo": "Refazer",
+      "zoomIn": "Aumentar zoom",
+      "zoomOut": "Diminuir zoom",
+      "rotate": "Girar",
+      "export": "Exportar",
+      "save": "Salvar"
+    },
+    "calibration": {
+      "title": "Calibrar Medições",
+      "description": "Para calibrar, desenhe uma linha sobre uma medida conhecida no PDF e informe o valor real.",
+      "referenceValue": "Valor real da referência",
+      "referenceDescription": "Descrição (opcional)",
+      "drawLine": "Desenhar linha de referência",
+      "calibrated": "Calibrado",
+      "notCalibrated": "Calibre as medições para obter valores precisos",
+      "calibrateNow": "Calibrar agora"
+    },
+    "properties": {
+      "title": "Propriedades",
+      "color": "Cor",
+      "strokeWidth": "Espessura",
+      "opacity": "Opacidade",
+      "fontSize": "Tamanho da fonte",
+      "fontFamily": "Fonte",
+      "fill": "Preenchimento",
+      "noSelection": "Selecione um objeto para ver suas propriedades"
+    },
+    "page": {
+      "pageOf": "Página {current} de {total}"
+    },
+    "unsavedChanges": "Alterações não salvas"
+  },
+  "stamps": {
+    "title": "Carimbos",
+    "newStamp": "Novo Carimbo",
+    "editStamp": "Editar Carimbo",
+    "deleteStamp": "Excluir Carimbo",
+    "stampName": "Nome do carimbo",
+    "stampText": "Texto",
+    "category": "Categoria",
+    "categories": {
+      "findings": "Achados",
+      "anatomy": "Anatomia",
+      "measurements": "Observações",
+      "signatures": "Assinaturas",
+      "symbols": "Símbolos",
+      "custom": "Personalizados"
+    },
+    "style": {
+      "font": "Fonte",
+      "background": "Fundo",
+      "border": "Borda"
+    },
+    "defaultStamps": "Carimbos padrão",
+    "customStamps": "Carimbos personalizados",
+    "cannotDeleteDefault": "Não é possível excluir carimbos padrão"
+  },
+  "calibrationPresets": {
+    "title": "Presets de Calibração",
+    "newPreset": "Novo Preset",
+    "equipmentType": "Tipo de equipamento",
+    "equipmentBrand": "Marca",
+    "equipmentModel": "Modelo",
+    "pixelSpacing": "Pixel spacing (mm/pixel)",
+    "notes": "Observações",
+    "types": {
+      "cbct": "Tomografia Cone Beam (CBCT)",
+      "panoramic": "Panorâmica",
+      "periapical": "Periapical",
+      "cephalometric": "Cefalométrica",
+      "other": "Outro"
+    }
+  },
+  "settings": {
+    "title": "Configurações",
+    "profile": "Perfil",
+    "appearance": "Aparência",
+    "language": "Idioma",
+    "theme": {
+      "title": "Tema",
+      "light": "Claro",
+      "dark": "Escuro",
+      "system": "Sistema"
+    },
+    "preferences": {
+      "title": "Preferências",
+      "autoSave": "Salvar automaticamente",
+      "autoSaveInterval": "Intervalo de salvamento automático",
+      "measurementUnit": "Unidade de medida",
+      "showRulers": "Mostrar réguas",
+      "defaultTool": "Ferramenta padrão"
+    },
+    "subscription": {
+      "title": "Assinatura",
+      "currentPlan": "Plano atual",
+      "upgrade": "Fazer upgrade",
+      "free": "Gratuito",
+      "pro": "Profissional",
+      "clinic": "Clínica"
+    },
+    "storage": {
+      "title": "Armazenamento",
+      "used": "Usado",
+      "of": "de",
+      "projects": "projetos"
+    }
+  },
+  "subscription": {
+    "limits": {
+      "projectsRemaining": "Você tem {count} projeto(s) restante(s) no plano {plan}.",
+      "projectsUnlimited": "Você tem projetos ilimitados.",
+      "storageLimit": "Limite de armazenamento atingido.",
+      "watermark": "PDFs exportados terão marca d'água. Faça upgrade para remover."
+    }
+  },
+  "errors": {
+    "generic": "Ocorreu um erro. Tente novamente.",
+    "notFound": "Não encontrado",
+    "unauthorized": "Você não tem permissão para acessar este recurso.",
+    "projectNotFound": "Projeto não encontrado",
+    "uploadFailed": "Erro ao fazer upload",
+    "saveFailed": "Erro ao salvar",
+    "loadFailed": "Erro ao carregar"
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Bem-vindo ao Template Fácil!",
+      "description": "Vamos fazer um tour rápido para você conhecer as principais funcionalidades."
+    },
+    "upload": {
+      "title": "Faça upload de um PDF",
+      "description": "Arraste um arquivo PDF ou clique aqui para selecionar do seu computador."
+    },
+    "tools": {
+      "title": "Ferramentas de anotação",
+      "description": "Use estas ferramentas para desenhar linhas, setas, círculos e adicionar texto ao PDF."
+    },
+    "calibration": {
+      "title": "Calibração de medidas",
+      "description": "Calibre o PDF com uma medida conhecida para obter medições precisas em milímetros."
+    },
+    "stamps": {
+      "title": "Carimbos",
+      "description": "Use carimbos pré-definidos ou crie os seus próprios para agilizar seu trabalho."
+    },
+    "export": {
+      "title": "Exportar",
+      "description": "Quando terminar, exporte o PDF com todas as suas anotações."
+    },
+    "finish": {
+      "title": "Pronto!",
+      "description": "Você está pronto para começar. Bom trabalho!"
+    }
+  }
+}

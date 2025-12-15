@@ -1,0 +1,223 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning"
+  },
+  "auth": {
+    "login": "Sign in",
+    "logout": "Sign out",
+    "register": "Create account",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "name": "Full name",
+    "forgotPassword": "Forgot password?",
+    "resetPassword": "Reset password",
+    "loginWithGoogle": "Sign in with Google",
+    "registerWithGoogle": "Sign up with Google",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "createFreeAccount": "Create free account"
+  },
+  "projects": {
+    "title": "My Projects",
+    "newProject": "New Project",
+    "noProjects": "No projects yet",
+    "noProjectsDescription": "Upload your first PDF to get started",
+    "upload": "Upload",
+    "uploadPdf": "Drag a PDF or click to select",
+    "maxSize": "Maximum 50MB • PDF files only",
+    "searchProjects": "Search projects...",
+    "projectsCount": "{count} project(s)",
+    "calibrated": "Calibrated",
+    "notCalibrated": "Not calibrated"
+  },
+  "editor": {
+    "tools": {
+      "select": "Select",
+      "pan": "Pan",
+      "line": "Line",
+      "arrow": "Arrow",
+      "circle": "Circle",
+      "rectangle": "Rectangle",
+      "ellipse": "Ellipse",
+      "text": "Text",
+      "freehand": "Freehand",
+      "measurement": "Measurement",
+      "angle": "Angle",
+      "stamp": "Stamp",
+      "eraser": "Eraser",
+      "calibrate": "Calibrate"
+    },
+    "actions": {
+      "undo": "Undo",
+      "redo": "Redo",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "rotate": "Rotate",
+      "export": "Export",
+      "save": "Save"
+    },
+    "calibration": {
+      "title": "Calibrate Measurements",
+      "description": "To calibrate, draw a line over a known measurement in the PDF and enter the actual value.",
+      "referenceValue": "Actual reference value",
+      "referenceDescription": "Description (optional)",
+      "drawLine": "Draw reference line",
+      "calibrated": "Calibrated",
+      "notCalibrated": "Calibrate measurements for accurate values",
+      "calibrateNow": "Calibrate now"
+    },
+    "properties": {
+      "title": "Properties",
+      "color": "Color",
+      "strokeWidth": "Stroke width",
+      "opacity": "Opacity",
+      "fontSize": "Font size",
+      "fontFamily": "Font",
+      "fill": "Fill",
+      "noSelection": "Select an object to see its properties"
+    },
+    "page": {
+      "pageOf": "Page {current} of {total}"
+    },
+    "unsavedChanges": "Unsaved changes"
+  },
+  "stamps": {
+    "title": "Stamps",
+    "newStamp": "New Stamp",
+    "editStamp": "Edit Stamp",
+    "deleteStamp": "Delete Stamp",
+    "stampName": "Stamp name",
+    "stampText": "Text",
+    "category": "Category",
+    "categories": {
+      "findings": "Findings",
+      "anatomy": "Anatomy",
+      "measurements": "Observations",
+      "signatures": "Signatures",
+      "symbols": "Symbols",
+      "custom": "Custom"
+    },
+    "style": {
+      "font": "Font",
+      "background": "Background",
+      "border": "Border"
+    },
+    "defaultStamps": "Default stamps",
+    "customStamps": "Custom stamps",
+    "cannotDeleteDefault": "Cannot delete default stamps"
+  },
+  "calibrationPresets": {
+    "title": "Calibration Presets",
+    "newPreset": "New Preset",
+    "equipmentType": "Equipment type",
+    "equipmentBrand": "Brand",
+    "equipmentModel": "Model",
+    "pixelSpacing": "Pixel spacing (mm/pixel)",
+    "notes": "Notes",
+    "types": {
+      "cbct": "Cone Beam CT (CBCT)",
+      "panoramic": "Panoramic",
+      "periapical": "Periapical",
+      "cephalometric": "Cephalometric",
+      "other": "Other"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "appearance": "Appearance",
+    "language": "Language",
+    "theme": {
+      "title": "Theme",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "preferences": {
+      "title": "Preferences",
+      "autoSave": "Auto save",
+      "autoSaveInterval": "Auto save interval",
+      "measurementUnit": "Measurement unit",
+      "showRulers": "Show rulers",
+      "defaultTool": "Default tool"
+    },
+    "subscription": {
+      "title": "Subscription",
+      "currentPlan": "Current plan",
+      "upgrade": "Upgrade",
+      "free": "Free",
+      "pro": "Professional",
+      "clinic": "Clinic"
+    },
+    "storage": {
+      "title": "Storage",
+      "used": "Used",
+      "of": "of",
+      "projects": "projects"
+    }
+  },
+  "subscription": {
+    "limits": {
+      "projectsRemaining": "You have {count} project(s) remaining on the {plan} plan.",
+      "projectsUnlimited": "You have unlimited projects.",
+      "storageLimit": "Storage limit reached.",
+      "watermark": "Exported PDFs will have a watermark. Upgrade to remove."
+    }
+  },
+  "errors": {
+    "generic": "An error occurred. Please try again.",
+    "notFound": "Not found",
+    "unauthorized": "You don't have permission to access this resource.",
+    "projectNotFound": "Project not found",
+    "uploadFailed": "Upload failed",
+    "saveFailed": "Save failed",
+    "loadFailed": "Load failed"
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Welcome to Template Fácil!",
+      "description": "Let's take a quick tour to show you the main features."
+    },
+    "upload": {
+      "title": "Upload a PDF",
+      "description": "Drag a PDF file or click here to select from your computer."
+    },
+    "tools": {
+      "title": "Annotation tools",
+      "description": "Use these tools to draw lines, arrows, circles, and add text to the PDF."
+    },
+    "calibration": {
+      "title": "Measurement calibration",
+      "description": "Calibrate the PDF with a known measurement to get accurate measurements in millimeters."
+    },
+    "stamps": {
+      "title": "Stamps",
+      "description": "Use pre-defined stamps or create your own to speed up your work."
+    },
+    "export": {
+      "title": "Export",
+      "description": "When you're done, export the PDF with all your annotations."
+    },
+    "finish": {
+      "title": "Ready!",
+      "description": "You're ready to get started. Good work!"
+    }
+  }
+}

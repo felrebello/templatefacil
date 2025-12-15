@@ -1,0 +1,63 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Função para verificar autenticação
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Função para verificar se é o dono
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    // Função para validar tipo de arquivo PDF
+    function isPdf() {
+      return request.resource.contentType == 'application/pdf';
+    }
+    
+    // Função para validar tipo de arquivo de imagem
+    function isImage() {
+      return request.resource.contentType.matches('image/.*');
+    }
+    
+    // Função para validar tamanho (50MB para PDFs)
+    function isValidPdfSize() {
+      return request.resource.size <= 50 * 1024 * 1024;
+    }
+    
+    // Função para validar tamanho (5MB para imagens)
+    function isValidImageSize() {
+      return request.resource.size <= 5 * 1024 * 1024;
+    }
+    
+    // PDFs originais e exportados
+    match /pdfs/{userId}/{projectId}/{fileName} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId) && isPdf() && isValidPdfSize();
+      allow delete: if isOwner(userId);
+    }
+    
+    // Thumbnails dos projetos
+    match /thumbnails/{userId}/{projectId}/{fileName} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId) && isImage() && isValidImageSize();
+      allow delete: if isOwner(userId);
+    }
+    
+    // Imagens de carimbos
+    match /stamps/{userId}/{stampId}/{fileName} {
+      allow read: if isOwner(userId);
+      allow write: if isOwner(userId) && isImage() && isValidImageSize();
+      allow delete: if isOwner(userId);
+    }
+    
+    // Avatar do usuário
+    match /avatars/{userId}/{fileName} {
+      allow read: if isAuthenticated(); // Outros podem ver avatars
+      allow write: if isOwner(userId) && isImage() && isValidImageSize();
+      allow delete: if isOwner(userId);
+    }
+  }
+}

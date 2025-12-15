@@ -1,0 +1,22 @@
+# Env
+.env
+.env.*
+!.env.example
+
+# Next
+.next/
+out/
+dist/
+build/
+
+# Dependências
+node_modules/
+**/node_modules/
+
+# Source maps (evita subir .map pesado/que expõe paths)
+*.map
+
+# (Opcional) Só para esse caso específico
+public/dicom-viewer/assets/*.map
+
+.claude/

@@ -1,0 +1,75 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Função auxiliar para verificar se o usuário está autenticado
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Função para verificar se o usuário é o dono do documento
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    // Usuários
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create: if isAuthenticated() && request.auth.uid == userId;
+      allow update: if isOwner(userId);
+      allow delete: if false; // Não permitir exclusão direta
+    }
+    
+    // Projetos
+    match /projects/{projectId} {
+      allow read: if isAuthenticated() && resource.data.userId == request.auth.uid;
+      allow create: if isAuthenticated() && request.resource.data.userId == request.auth.uid;
+      allow update: if isAuthenticated() && resource.data.userId == request.auth.uid;
+      allow delete: if isAuthenticated() && resource.data.userId == request.auth.uid;
+    }
+    
+    // Carimbos
+    match /stamps/{stampId} {
+      allow read: if isAuthenticated() && resource.data.userId == request.auth.uid;
+      allow create: if isAuthenticated() && request.resource.data.userId == request.auth.uid;
+      allow update: if isAuthenticated() && resource.data.userId == request.auth.uid;
+      // Não permitir deletar carimbos padrão
+      allow delete: if isAuthenticated() && 
+        resource.data.userId == request.auth.uid && 
+        resource.data.isDefault == false;
+    }
+    
+    // Presets de calibração
+    match /calibration_presets/{presetId} {
+      allow read: if isAuthenticated() && resource.data.userId == request.auth.uid;
+      allow create: if isAuthenticated() && request.resource.data.userId == request.auth.uid;
+      allow update: if isAuthenticated() && resource.data.userId == request.auth.uid;
+      allow delete: if isAuthenticated() && resource.data.userId == request.auth.uid;
+    }
+    
+    // Logs de uso (somente criação)
+    match /usage_logs/{logId} {
+      allow read: if false; // Apenas backend
+      allow create: if isAuthenticated() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if false;
+    }
+    
+    // Organizações (para plano clínica)
+    match /organizations/{orgId} {
+      allow read: if isAuthenticated() && 
+        (resource.data.ownerId == request.auth.uid || 
+         exists(/databases/$(database)/documents/organization_members/$(orgId + '_' + request.auth.uid)));
+      allow create: if isAuthenticated();
+      allow update: if isAuthenticated() && resource.data.ownerId == request.auth.uid;
+      allow delete: if isAuthenticated() && resource.data.ownerId == request.auth.uid;
+    }
+    
+    // Membros da organização
+    match /organization_members/{memberId} {
+      allow read: if isAuthenticated();
+      allow create, update, delete: if isAuthenticated() && 
+        exists(/databases/$(database)/documents/organizations/$(resource.data.organizationId)) &&
+        get(/databases/$(database)/documents/organizations/$(resource.data.organizationId)).data.ownerId == request.auth.uid;
+    }
+  }
+}
